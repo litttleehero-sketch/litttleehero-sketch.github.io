@@ -36,8 +36,8 @@
     <div class="meta">
       <span><strong>Uygulama:</strong> Umaya: Regl &amp; Gebelik Takibi</span>
       <span><strong>Paket kimliği:</strong> com.umaya.app</span>
-      <span><strong>Yürürlük tarihi:</strong> 01.11.2026</span>
-      <span><strong>Sürüm:</strong> 1.1</span>
+      <span><strong>Yürürlük tarihi:</strong> 05.12.2026</span>
+      <span><strong>Sürüm:</strong> 1.2</span>
     </div>
     <div class="lang"><a href="#english">English version below ↓</a></div>
   </header>
@@ -58,17 +58,29 @@
         <tr><td class="l">Doğurganlık kayıtları</td><td>LH ve gebelik testi sonuçları, bazal vücut ısısı, servikal mukus ve cinsel ilişki kaydı (yalnızca Bebek Planı modunda, isteğe bağlı).</td><td>yalnızca cihazda</td></tr>
         <tr><td class="l">Vücut ölçüleri</td><td>Boy, kilo, göbek çevresi; VKİ ve gebelikte kilo artışı aralığı.</td><td>yalnızca cihazda</td></tr>
         <tr><td class="l">Araç verileri</td><td>Tekme sayımı, kasılma zamanlayıcısı, hastane çantası, su takibi, gebelik testi kayıtları.</td><td>yalnızca cihazda</td></tr>
+        <tr><td class="l">İlaç ve vitamin hatırlatmaları</td><td>İlaç/vitamin/doğum kontrol hapı adı, saati ve alındı işaretleri.</td><td>yalnızca cihazda</td></tr>
+        <tr><td class="l">Doğum sonrası ve bebek günlüğü</td><td>Doğum tarihi, isteğe bağlı bebek adı, beslenme şekli; emzirme, biberon, bez ve uyku kayıtları (45 gün).</td><td>yalnızca cihazda</td></tr>
+        <tr><td class="l">Anılar</td><td>Zaman kapsülü mektupları, bebek ismi favorileri, doktora sorular, karın fotoğrafları (uygulamanın kendi klasöründe).</td><td>yalnızca cihazda</td></tr>
         <tr><td class="l">Uygulama ayarları</td><td>Dil, mod, takma ad, bildirim ve paylaşım tercihleri.</td><td>yalnızca cihazda</td></tr>
       </tbody>
     </table>
   </div>
   <p>Bu veriler cihazın uygulamaya özel depolama alanında (AsyncStorage) tutulur. Uygulama çalışmak için internete ihtiyaç duymaz; internet yalnızca reklamların yüklenmesi için kullanılır.</p>
 
+  <h2>Apple Sağlık (HealthKit) — yalnızca iPhone</h2>
+  <p>Profil'de "Apple Sağlık" bağlantısını açarsanız Umaya, kaydettiğiniz <strong>regl günlerini</strong> (kanama yoğunluğu ve döngü başlangıcı) Apple Sağlık'a yazar. "Apple Sağlık'tan regl geçmişini al" düğmesine bastığınızda ise Apple Sağlık'taki son 2 yılın regl kayıtlarını okuyup uygulamaya ekler. Başka hiçbir sağlık verisi okunmaz veya yazılmaz. HealthKit verileri <strong>cihazınızdan çıkmaz, hiçbir sunucuya gönderilmez, reklam veya pazarlama amacıyla kullanılmaz ve üçüncü taraflarla paylaşılmaz</strong>. İzni istediğiniz an <em>Ayarlar › Sağlık › Veri Erişimi ve Aygıtlar › Umaya</em> bölümünden kaldırabilirsiniz.</p>
+
+  <h2>Kamera ve Fotoğraflar</h2>
+  <p>Karın albümü için kamerayı veya fotoğraf seçiciyi yalnızca siz bir fotoğraf eklemek istediğinizde kullanırız. Seçtiğiniz fotoğraflar uygulamanın kendi klasörüne kopyalanır, hiçbir yere yüklenmez; galerinizin geri kalanına erişilmez.</p>
+
+  <h2>Yedekleme ve Widget</h2>
+  <p>"Yedek oluştur" ile verileriniz tek bir dosyaya yazılır ve paylaşım ekranı açılır; dosyayı nereye kaydedeceğinizi (ör. iCloud Drive, e-posta) siz seçersiniz. Dosya şifreli değildir, güvenli bir yerde saklayın. iPhone ana ekran widget'ı yalnızca döngü günü, gebelik haftası veya bebeğin yaşı gibi özet bilgiyi cihazda gösterir; "Widget'ta gizli mod" açıkken hassas kelimeler gösterilmez.</p>
+
   <h2>Partner Kodu</h2>
   <p>"Partner Bağlantısı" özelliğini kullanırsanız uygulama, seçtiğiniz bilgileri (takma ad, mod, son regl veya gebelik tarihleri; izin verdiyseniz son ruh hali/semptomlar ve kilo) içeren bir <strong>kod</strong> üretir. Bu kod hiçbir sunucuya gönderilmez; yalnızca sizin seçtiğiniz kişiye <strong>sizin</strong> paylaşmanızla (ör. WhatsApp, SMS) ulaşır. Kod şifreli değildir, bu yüzden yalnızca güvendiğiniz kişiyle paylaşın. Notlarınız, günlük kayıt geçmişiniz ve test sonuçlarınız koda eklenmez.</p>
 
   <h2>Bildirimler</h2>
-  <p>Gebelik test hatırlatmalarını açarsanız, bildirimler telefonunuzda yerel olarak planlanır. Bildirim içeriği hiçbir sunucuya gönderilmez. İzni dilediğiniz an uygulamadan veya telefon ayarlarından kapatabilirsiniz.</p>
+  <p>Günlük özet, ilaç, test, etkinlik ve doğum sonrası hatırlatmaları telefonunuzda yerel olarak planlanır; varsayılan olarak kilit ekranında hassas kelime içermez. Bildirim içeriği hiçbir sunucuya gönderilmez. İzni dilediğiniz an uygulamadan veya telefon ayarlarından kapatabilirsiniz.</p>
 
   <h2>Reklamlar ve Üçüncü Taraf Hizmetler</h2>
   <p>Uygulama ücretsizdir ve <strong>Google AdMob</strong> reklamları gösterir. AdMob; reklamları sunmak, sıklığını sınırlamak ve ölçmek için cihazınızın <strong>reklam kimliği</strong>, IP adresi, cihaz ve uygulama bilgileri gibi verileri toplayabilir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlar, Google'ın onay formu (UMP) ile aldığımız tercihinize göre kişiselleştirilir veya kişiselleştirilmez; tercihinizi Profil › Ayarlar › "Reklam gizlilik seçenekleri" bölümünden değiştirebilirsiniz.</p>
@@ -102,18 +114,24 @@
   <h1>Umaya: Period &amp; Pregnancy Tracker — Privacy Policy</h1>
   <div class="meta">
     <span><strong>Package:</strong> com.umaya.app</span>
-    <span><strong>Effective date:</strong> November 1, 2026</span>
-    <span><strong>Version:</strong> 1.1</span>
+    <span><strong>Effective date:</strong> December 5, 2026</span>
+    <span><strong>Version:</strong> 1.2</span>
   </div>
 
   <h2>Summary</h2>
-  <p>Umaya has <strong>no account, no sign-in and no backend server</strong>. The health information you enter (period, cycle, pregnancy, symptoms, mood, notes, fertility entries such as LH tests, basal body temperature, cervical mucus and sexual activity, weight and body measurements, tool data and settings) is stored <strong>only on your device</strong>. It is never sent to us or any server, never sold, and never used for advertising.</p>
+  <p>Umaya has <strong>no account, no sign-in and no backend server</strong>. The health information you enter (period, cycle, pregnancy, postpartum and baby log, medications, letters and bump photos, symptoms, mood, notes, fertility entries such as LH tests, basal body temperature, cervical mucus and sexual activity, weight and body measurements, tool data and settings) is stored <strong>only on your device</strong>. It is never sent to us or any server, never sold, and never used for advertising.</p>
+
+  <h2>Apple Health (HealthKit) — iPhone only</h2>
+  <p>If you turn on "Apple Health" in Profile, Umaya writes the <strong>period days</strong> you log (flow and cycle start) to Apple Health. When you tap "Import period history from Apple Health", it reads your period entries from the last 2 years and adds them to the app. No other health data is read or written. HealthKit data <strong>never leaves your device, is never sent to a server, is never used for advertising or marketing and is never shared with third parties</strong>. You can revoke access at any time in <em>Settings › Health › Data Access &amp; Devices › Umaya</em>.</p>
+
+  <h2>Camera, Photos, Backups &amp; Widget</h2>
+  <p>The camera and photo picker are used only when you add a bump photo; photos are copied into the app's own folder and never uploaded. "Create backup" writes your data to a single file and opens the share sheet so you choose where to save it; the file is not encrypted, so keep it somewhere safe. The iPhone home screen widget shows only summary information on your device; with "Discreet widget" on, no sensitive words appear.</p>
 
   <h2>Partner Code</h2>
   <p>If you use "Partner Link", the app creates a code containing the information you choose (nickname, mode, latest period or pregnancy dates and, if you allow it, latest mood/symptoms and weight). The code is not uploaded anywhere; it only reaches the person you share it with yourself. The code is not encrypted, so share it only with someone you trust.</p>
 
   <h2>Notifications</h2>
-  <p>Pregnancy test reminders, if you turn them on, are scheduled locally on your device.</p>
+  <p>Daily summary, medication, test, event and postpartum reminders are scheduled locally on your device and, by default, contain no sensitive words on the lock screen.</p>
 
   <h2>Ads (Google AdMob)</h2>
   <p>The app is free and shows ads from Google AdMob, which may collect your device's advertising ID, IP address and device/app information to serve, limit and measure ads. In the EEA, UK and Switzerland, ads are personalized or not according to the choice you make in Google's consent form (UMP); you can change it in Profile › Settings › "Ad privacy options". <strong>Your health data is never shared with AdMob or any ad network and is not used for ad targeting.</strong> See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</p>
