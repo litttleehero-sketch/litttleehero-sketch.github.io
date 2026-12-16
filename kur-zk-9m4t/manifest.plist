@@ -9,7 +9,7 @@
       <array>
         <dict>
           <key>kind</key><string>software-package</string>
-          <key>url</key><string>https://api.codemagic.io/artifacts/.eJwVwclygjAAANB_8c5MWZrAwQMgCLIakVQvDqAJawkBZfn6Tt_bUf2fwZ02U664dbNYmO9IB6msfeX5kKQzU-3Ppi5FROKXKzOIc5LGzMbD-ooBGwqZ0uTj8_jU5RBZZ46jUKOpmgOuYHEKAqPyB1cg3xJ5rqToDtC-Vsz8kaNgzG7PLtQap5nnXlY2wfK4OSnbsr4dDD5QbVvxQEWpsB_hraxAF0XmeXYRvR_vJ8tABBXkiSW3L3RoaE2wmqPvZeKFTOVBDR9GXJasPiKV-knv0_F83QBSyvHRZEp-NKfl3bFaqNnAqrofaMBd0AYjtGAmSuDXcbbO46ik-_3uD4iJYvk.hQ_NmO0rg-BzeADwEJb00gaiQuE</string>
+          <key>url</key><string>https://api.codemagic.io/artifacts/.eJwVzUtygjAAANC7uGcmgEnJwkXayKdBAcvPbhhgCIgQJMinnr7tu8Db1eTfu3QmUEmRKvo2Ra3rJvulWleWdngEQlWOpS-sOXIDiPma5T18LInIw0Y-4ZzR_Zkv92IwokfXJwAl_l7WK9WIW7pCn5iFfe3Emta38k5LvQpqNi4JRYhhGnuT-kzN2ClkmJ5N2TmUjy8_DApb8FtvwkageJYjMgqbvWZqXqe1Ztn1aSsK6EQTDttfbhQgj8jDCfr58okyttnoPYJ2iFXuTN1R1lCR0Te2vMVnJ35pabuJWOpuMrx08rPcbuReDm-Bp5KvjyXIQFCfiXWqjJGD43o47H4Bm4lh9Q.w8W1Ol3mho9NqhfshBnMgVG9ml4</string>
         </dict>
       </array>
       <key>metadata</key>
@@ -23,3 +23,4 @@
   </array>
 </dict>
 </plist>
+
